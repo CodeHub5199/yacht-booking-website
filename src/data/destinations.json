@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "mumbai-harbour",
+    "name": "Mumbai Harbour",
+    "description": "Gateway of India, the Elephanta Caves ferry route and a Marine Drive sunset cruise.",
+    "image": null
+  },
+  {
+    "slug": "north-goa",
+    "name": "North Goa Coast",
+    "description": "Calangute, Candolim and Fort Aguada, with beach-stop lunches and water sports.",
+    "image": null
+  },
+  {
+    "slug": "kochi-backwaters",
+    "name": "Kochi Backwaters",
+    "description": "Fort Kochi harbour and Vypeen, with slow, calm cruising along the backwaters.",
+    "image": null
+  }
+]

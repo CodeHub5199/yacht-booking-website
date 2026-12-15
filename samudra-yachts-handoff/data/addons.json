@@ -1,0 +1,52 @@
+[
+  {
+    "id": "thali",
+    "name": "Veg or non-veg thali",
+    "price": 650,
+    "unit": "per_guest",
+    "note": "Per guest",
+    "bookable": true
+  },
+  {
+    "id": "photographer",
+    "name": "Photographer",
+    "price": 6000,
+    "unit": "per_charter",
+    "note": "3 hours on board",
+    "bookable": true
+  },
+  {
+    "id": "dj",
+    "name": "DJ and sound system",
+    "price": 8000,
+    "unit": "per_charter",
+    "note": "Per charter",
+    "bookable": true
+  },
+  {
+    "id": "decor",
+    "name": "Flower and rangoli decor",
+    "price": 5000,
+    "priceFrom": true,
+    "unit": "per_charter",
+    "note": "Starting price",
+    "bookable": false
+  },
+  {
+    "id": "transfer",
+    "name": "Hotel pick-up and drop",
+    "price": 3000,
+    "unit": "per_charter",
+    "note": "Within Mumbai city limits",
+    "bookable": false
+  },
+  {
+    "id": "water-sports",
+    "name": "Water sports in Goa",
+    "price": 2500,
+    "priceFrom": true,
+    "unit": "per_guest",
+    "note": "Jet ski, parasailing, banana ride",
+    "bookable": false
+  }
+]

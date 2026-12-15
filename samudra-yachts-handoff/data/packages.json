@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "sunset-cruise",
+    "name": "Sunset Cruise",
+    "location": "Mumbai",
+    "duration": "3 hours",
+    "maxGuests": 10,
+    "price": 24999,
+    "featured": false,
+    "includes": [
+      "Licensed captain and crew",
+      "Soft drinks, snacks and water",
+      "Gateway of India to Marine Drive route",
+      "Sunset photo stop"
+    ]
+  },
+  {
+    "slug": "celebration",
+    "name": "Celebration Package",
+    "location": "Mumbai",
+    "duration": "4 hours",
+    "maxGuests": 20,
+    "price": 59999,
+    "featured": true,
+    "includes": [
+      "Flower and rangoli decor",
+      "Birthday cake and DJ sound system",
+      "Veg or non-veg buffet for 20",
+      "Hotel pick-up and drop"
+    ]
+  },
+  {
+    "slug": "goa-party-cruise",
+    "name": "Goa Party Cruise",
+    "location": "North Goa",
+    "duration": "Full day",
+    "maxGuests": 30,
+    "price": 89999,
+    "featured": false,
+    "includes": [
+      "Beach stop with water sports",
+      "Goan seafood lunch",
+      "Music and sound system",
+      "Dolphin-spotting route, weather permitting"
+    ]
+  }
+]

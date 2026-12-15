@@ -1,0 +1,78 @@
+[
+  {
+    "slug": "sea-breeze-45",
+    "name": "Sea Breeze 45",
+    "type": "Motor yacht",
+    "lengthFt": 45,
+    "maxGuests": 12,
+    "hourlyRate": 18000,
+    "minHours": 2,
+    "highlight": "AC cabin",
+    "destination": "mumbai-harbour",
+    "image": "/images/sea-breeze-45.jpg",
+    "imageAlt": "Sea Breeze 45 motor yacht on turquoise water",
+    "description": "A comfortable 45 ft motor yacht for family sunsets, birthdays and small celebrations. Shaded deck seating, an air-conditioned cabin and a crew that handles the sailing so you can relax.",
+    "features": [
+      "45 ft length",
+      "Up to 12 guests",
+      "AC cabin",
+      "Captain included",
+      "Life jackets and first-aid kit"
+    ],
+    "included": [
+      "Licensed captain and one crew member",
+      "Bottled water, soft drinks and light snacks",
+      "Safety briefing, life jackets and first-aid kit",
+      "Hotel pick-up and drop on request"
+    ]
+  },
+  {
+    "slug": "saffron-star-60",
+    "name": "Saffron Star 60",
+    "type": "Luxury yacht",
+    "lengthFt": 60,
+    "maxGuests": 20,
+    "hourlyRate": 32000,
+    "minHours": 2,
+    "highlight": "Sun deck",
+    "destination": "mumbai-harbour",
+    "image": "/images/saffron-star-60.jpg",
+    "imageAlt": "Saffron Star 60 flybridge yacht at sunset",
+    "description": "[TODO: client to supply]",
+    "features": [],
+    "included": []
+  },
+  {
+    "slug": "marina-queen-80",
+    "name": "Marina Queen 80",
+    "type": "Flybridge yacht",
+    "lengthFt": 80,
+    "maxGuests": 30,
+    "hourlyRate": 55000,
+    "minHours": 3,
+    "highlight": "Lounge",
+    "destination": "north-goa",
+    "image": "/images/marina-queen-80.jpg",
+    "imageAlt": "Marina Queen 80 superyacht cruising near islands",
+    "description": "[TODO: client to supply]",
+    "features": [],
+    "included": []
+  },
+  {
+    "slug": "konkan-pearl-38",
+    "name": "Konkan Pearl 38",
+    "type": "Sailing yacht",
+    "lengthFt": 38,
+    "maxGuests": 8,
+    "hourlyRate": 12000,
+    "minHours": 2,
+    "highlight": "Wind and motor",
+    "destination": "kochi-backwaters",
+    "image": "/images/konkan-pearl-38.jpg",
+    "imageAlt": "Konkan Pearl 38 sailing yacht under a clear sky",
+    "imagePosition": "center 40%",
+    "description": "[TODO: client to supply]",
+    "features": [],
+    "included": []
+  }
+]

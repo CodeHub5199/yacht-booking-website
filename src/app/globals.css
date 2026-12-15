@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+/*
+ * Single source of truth for design tokens: samudra-yachts-handoff/tokens/tokens.css (not copied).
+ * Every token there is mapped into the Tailwind theme below.
+ */
+@import "../../samudra-yachts-handoff/tokens/tokens.css";
+
+/* next/font exposes --font-playfair and --font-inter on <html>; point the token fonts at them. */
+:root {
+  --font-display: var(--font-playfair), Georgia, serif;
+  --font-body: var(--font-inter), system-ui, sans-serif;
+
+  /*
+   * Derived values named in docs/HANDOFF.md or used in reference/*.html that
+   * tokens.css does not define: button hover states and the closing-CTA lead text.
+   */
+  --navy-800: #13294a;
+  --gold-600: #b5852a;
+  --ocean-50: #e3eef6;
+}
+
+@theme inline {
+  /* Only the palette in tokens.css exists; Tailwind's default colours are removed. */
+  --color-*: initial;
+
+  --color-navy-900: var(--navy-900);
+  --color-navy-800: var(--navy-800);
+  --color-ocean-600: var(--ocean-600);
+  --color-ocean-100: var(--ocean-100);
+  --color-ocean-50: var(--ocean-50);
+  --color-sky-300: var(--sky-300);
+  --color-gold-600: var(--gold-600);
+  --color-gold-500: var(--gold-500);
+  --color-gold-400: var(--gold-400);
+  --color-gold-100: var(--gold-100);
+  --color-cream-50: var(--cream-50);
+  --color-cream-100: var(--cream-100);
+  --color-sand-200: var(--sand-200);
+  --color-sand-300: var(--sand-300);
+  --color-ink-900: var(--ink-900);
+  --color-ink-700: var(--ink-700);
+  --color-ink-600: var(--ink-600);
+  --color-mist-100: var(--mist-100);
+  --color-mist-200: var(--mist-200);
+  --color-mist-300: var(--mist-300);
+  --color-white: var(--white);
+  --color-overlay-hero: var(--overlay-hero);
+  --color-border-on-navy: var(--border-on-navy);
+  --color-border-ghost: var(--border-ghost);
+
+  /* Typography */
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --text-display: var(--text-display);
+  --text-display--line-height: 1.05;
+  --text-display-mobile: var(--text-display-mobile);
+  --text-display-mobile--line-height: 1.05;
+  --text-h1-detail: var(--text-h1-detail);
+  --text-h1-detail--line-height: 1.1;
+  --text-h2: var(--text-h2);
+  --text-h2--line-height: 1.1;
+  --text-h2-sm: var(--text-h2-sm);
+  --text-h2-sm--line-height: 1.1;
+  --text-h3-lg: var(--text-h3-lg);
+  --text-h3: var(--text-h3);
+  --text-h3-sm: var(--text-h3-sm);
+  --text-lead: var(--text-lead);
+  --text-lead--line-height: 1.65;
+  --text-body: var(--text-body);
+  --text-small: var(--text-small);
+  --text-caption: var(--text-caption);
+  --tracking-eyebrow: var(--tracking-eyebrow);
+
+  /* Layout */
+  --container-site: var(--container);
+  --spacing-gutter: var(--gutter);
+  --spacing-gutter-mobile: var(--gutter-mobile);
+  --spacing-section: var(--section-y);
+  --spacing-grid: var(--gap-grid);
+  --spacing-grid-2: var(--gap-grid-2);
+
+  /* Radius */
+  --radius-pill: var(--radius-pill);
+  --radius-image-lg: var(--radius-image-lg);
+  --radius-card: var(--radius-card);
+  --radius-feature: var(--radius-feature);
+  --radius-thumb: var(--radius-thumb);
+  --radius-field-lg: var(--radius-field-lg);
+  --radius-field: var(--radius-field);
+
+  /* Elevation */
+  --shadow-float: var(--shadow-float);
+  --shadow-sidebar: var(--shadow-sidebar);
+
+  /*
+   * Breakpoints. The design says "<= 1000px" and "<= 640px"; Tailwind's max-*
+   * variants are exclusive (width < value), so the values are 1px higher.
+   * Use max-tablet: and max-mobile:.
+   */
+  --breakpoint-tablet: 1001px;
+  --breakpoint-mobile: 641px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 24px;
+  }
+
+  body {
+    background: var(--cream-50);
+    color: var(--ink-900);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    /* The reference leaves line-height at the browser default; set it per element. */
+    line-height: normal;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 700;
+  }
+
+  /* Visible focus ring: 3px gold-400, 2px offset. */
+  :focus-visible {
+    outline: 3px solid var(--gold-400);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
